@@ -1,0 +1,103 @@
+{
+  "authentication": {
+    "game_version": "5.62",
+    "guest_namespace": 19778,
+    "mode": "guest",
+    "platform_id": 0,
+    "protocol": 228
+  },
+  "load_test": {
+    "acceptance": {
+      "max_memory_growth_mb": 128.0,
+      "max_p99_latency_ms": 500.0,
+      "max_unexpected_disconnect_rate": 0.05,
+      "min_auth_success_rate": 0.95,
+      "min_connection_success_rate": 0.95,
+      "min_test_duration_seconds": 3.0,
+      "min_world_join_success_rate": 0.95,
+      "warning_on_memory_growth": true
+    },
+    "auto_chat": true,
+    "auto_join_world": true,
+    "auto_movement": true,
+    "max_load": 100,
+    "ramp_up_per_second": 5.0,
+    "stage_duration_seconds": 20,
+    "stages": [
+      10,
+      50,
+      100,
+      250,
+      500,
+      1000,
+      2500,
+      5000,
+      10000
+    ]
+  },
+  "log_dir": "logs",
+  "monitoring": {
+    "db_probe": {
+      "database": "",
+      "enabled": true,
+      "host": "127.0.0.1",
+      "interval_ms": 5000,
+      "mysql_enabled": false,
+      "password": "",
+      "port": 3306,
+      "user": ""
+    },
+    "process_names": [
+      "Master.exe",
+      "Game.exe"
+    ],
+    "sample_interval_ms": 1000
+  },
+  "operations": {
+    "chat_interval_max_ms": 15000,
+    "chat_interval_min_ms": 8000,
+    "chat_templates": [
+      "Load test message from {name} #{nonce}",
+      "Stability check {name} nonce {nonce}",
+      "MultiBot controlled chat test {nonce}",
+      "Hello from test client {name} {nonce}",
+      "Protocol pacing check {nonce}"
+    ],
+    "global_chat_rate_per_second": 20,
+    "global_movement_rate_per_second": 100,
+    "max_join_requests_per_second": 50,
+    "movement_interval_max_ms": 3500,
+    "movement_interval_min_ms": 1800,
+    "ping_interval_ms": 5000
+  },
+  "reconnect": {
+    "base_delay_ms": 1000,
+    "enabled": true,
+    "max_attempts": 3,
+    "max_delay_ms": 15000
+  },
+  "report_dir": "reports",
+  "scale": {
+    "auth_timeout_ms": 15000,
+    "bot_count": 1000,
+    "cleanup_wait_ms": 2000,
+    "connect_timeout_ms": 8000,
+    "enter_game_delay_ms": 250,
+    "max_concurrent_connections": 1000,
+    "presets": [
+      10,
+      100,
+      500,
+      1000,
+      5000,
+      10000
+    ],
+    "ramp_up_per_second": 5.0
+  },
+  "target": {
+    "game_host_override": "",
+    "host": "127.0.0.1",
+    "logon_port": 18000,
+    "subserver_count": 2
+  }
+}

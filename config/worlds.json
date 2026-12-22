@@ -1,0 +1,34 @@
+{
+  "worlds": [
+    {
+      "full_cooldown_ms": 30000,
+      "max_players": 0,
+      "name": "START1",
+      "weight": 20.0
+    },
+    {
+      "full_cooldown_ms": 30000,
+      "max_players": 0,
+      "name": "START2",
+      "weight": 20.0
+    },
+    {
+      "full_cooldown_ms": 30000,
+      "max_players": 0,
+      "name": "START3",
+      "weight": 20.0
+    },
+    {
+      "full_cooldown_ms": 30000,
+      "max_players": 0,
+      "name": "START4",
+      "weight": 20.0
+    },
+    {
+      "full_cooldown_ms": 30000,
+      "max_players": 0,
+      "name": "START5",
+      "weight": 20.0
+    }
+  ]
+}
